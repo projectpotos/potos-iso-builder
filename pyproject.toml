@@ -3,7 +3,7 @@ name = "potos-iso-builder"
 version = "1.0.0"
 description = "Build customised Fedora installer ISOs with kickstart templating"
 requires-python = ">=3.12"
-dependencies = ["jinja2==3.1.6", "pyyaml==6.0.3"]
+dependencies = ["jinja2==3.1.6", "pyyaml==6.0.4"]
 
 [project.scripts]
 build-iso = "build:main"
@@ -17,7 +17,7 @@ dev = [
     "pre-commit==4.7.0",
 ]
 test = ["pytest==9.2.0"]
-lint = ["ruff==0.17.5", "yamllint==1.38.0", "shellcheck-jinja"]
+lint = ["ruff==0.17.6", "yamllint==1.38.0", "shellcheck-jinja"]
 
 [tool.uv.sources]
 shellcheck-jinja = { git = "https://github.com/projectpotos/shellcheck-jinja", tag = "v0.4.0" }
